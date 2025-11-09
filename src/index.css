@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-background text-neutral-200 antialiased font-sans;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+@layer components {
+  .tile-min-h {
+    min-height: 20rem; /* 320px */
+  }
+
+  .tile-min-h-compact {
+    min-height: 16.875rem; /* 270px */
+  }
+
+  .tile-width-base {
+    min-width: 15rem; /* 240px */
+  }
+
+  .tile-width-active {
+    min-width: 27.5rem; /* 440px */
+  }
+
+  .tile-frame-active {
+    height: 20rem; /* 320px */
+  }
+
+  .tile-frame-compact {
+    height: 16.875rem; /* 270px */
+  }
+}
